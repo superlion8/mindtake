@@ -1,0 +1,9 @@
+{
+  "name": "FlashThought",
+  "description": "A mobile-first personal knowledge management app featuring AI insights, source traceability, and thought stream capture.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ]
+}
